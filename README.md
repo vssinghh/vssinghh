@@ -1,4 +1,4 @@
-I build software for robotics simulation, policy training, and real robot deployment.
+Software engineer building open source projects in robotics simulation, policy training, and real robot deployment.
 
 ## Robotics Projects
 
