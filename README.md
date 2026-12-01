@@ -1,7 +1,5 @@
 Robotics software engineer working on GPU simulation, policy training, and sim-to-real deployment infrastructure (MuJoCo, mjlab, PyTorch, ONNX).
 
-Engineering notes: [vipins.pages.dev](https://vipins.pages.dev)
-
 ## Robotics Projects
 
 | Project | Focus | Highlights |
