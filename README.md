@@ -2,26 +2,12 @@ Software engineer building open source projects in robotics simulation, policy t
 
 ## Robotics Projects
 
-| Project | What it does |
-| :--- | :--- |
-| **[so101-mjlab](https://github.com/vssinghh/so101-mjlab)** | Trains a cube lifting policy for the SO-ARM101 arm across 2,048 parallel MuJoCo Warp environments and deploys it at 50 Hz over ONNX on real hardware, including servo system identification. Listed in [`mujocolab/mjlab`](https://github.com/mujocolab/mjlab/blob/main/docs/source/research.rst). |
-| **[floraflow](https://github.com/vssinghh/floraflow)** | Multi camera flow matching policy for a Franka Panda arm pouring water in MuJoCo, running in 5.2 ms at 20 Hz with keypoint and camera attention telemetry across 17 ablations. |
-| **[alloyflow](https://github.com/vssinghh/alloyflow)** | Vision flow matching on the SO-ARM101 arm comparing simulation only, real only, fine tuning, and mixed sim and real training across three tabletop tasks. |
-| **[pelican-eval](https://github.com/vssinghh/pelican-eval)** | Benchmark testing how well vision language models control the SO-ARM101 arm to draw on a whiteboard in MuJoCo simulation and on real hardware. |
+* **[so101-mjlab](https://github.com/vssinghh/so101-mjlab):** GPU RL cube lifting policy and 50 Hz ONNX deployment on a physical SO-ARM101 arm, built on `mjlab`.
+* **[floraflow](https://github.com/vssinghh/floraflow):** Multi camera flow matching policy for a Franka Panda pouring task in MuJoCo, with live keypoint and camera attention telemetry.
+* **[alloyflow](https://github.com/vssinghh/alloyflow):** Multi task vision flow matching on the SO-ARM101 comparing sim, real, fine tuning, and mixed training.
+* **[pelican-eval](https://github.com/vssinghh/pelican-eval):** Embodied VLM benchmark for drawing on a whiteboard with the SO-ARM101 in simulation and on real hardware.
 
-## Open Source Robotics Contributions
+## Open Source Contributions
 
-* **[mujocolab/mjlab](https://github.com/mujocolab/mjlab):** Fixed `feet_swing_height` reset state ([`#1205`](https://github.com/mujocolab/mjlab/pull/1205)), velocity command override logic ([`#1214`](https://github.com/mujocolab/mjlab/pull/1214)), and material matching for unnamed geoms ([`#1256`](https://github.com/mujocolab/mjlab/pull/1256)); added `so101-mjlab` to community projects ([`#1260`](https://github.com/mujocolab/mjlab/pull/1260)).
-* **[zauberzeug/rosys](https://github.com/zauberzeug/rosys):** Fixed camera calibration ray checks ([`#488`](https://github.com/zauberzeug/rosys/pull/488)), GNSS reconnect crash handling ([`#489`](https://github.com/zauberzeug/rosys/pull/489)), `GeoPoint.shift_by` angle precedence ([`#492`](https://github.com/zauberzeug/rosys/pull/492)), and `Steerer` speed resets on stop ([`#506`](https://github.com/zauberzeug/rosys/pull/506)).
-* **[arounamounchili/linkforge](https://github.com/arounamounchili/linkforge):** Fixed scaled mesh centering in Blender URDF export ([`#318`](https://github.com/arounamounchili/linkforge/pull/318)).
-
-## Other Systems & Open Source Work
-
-* **[leaktap](https://github.com/vssinghh/leaktap):** CLI, terminal dashboard, and local HTTP proxy wiretap that scans local configs, SQLite stores, and live API traffic from coding agents and MCP servers for leaked secrets.
-* **[MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator):** Built four spec validators for station pathways, stop proximity, child stop distances, and continuous transit trips ([`#2170`](https://github.com/MobilityData/gtfs-validator/pull/2170), [`#2173`](https://github.com/MobilityData/gtfs-validator/pull/2173), [`#2218`](https://github.com/MobilityData/gtfs-validator/pull/2218), [`#2244`](https://github.com/MobilityData/gtfs-validator/pull/2244)).
-* **[philterd/phileas](https://github.com/philterd/phileas):** Implemented HIPAA Safe Harbor zip code redaction and multi locale ISO 4217 currency detection filters ([`#328`](https://github.com/philterd/phileas/pull/328), [`#487`](https://github.com/philterd/phileas/pull/487), [`#488`](https://github.com/philterd/phileas/pull/488)).
-* **[uswds/uswds](https://github.com/uswds/uswds):** Fixed a modal teardown bug in the U.S. Web Design System where pages stayed locked behind `aria-hidden` after the modal trigger left the DOM ([`#6786`](https://github.com/uswds/uswds/pull/6786)).
-
-## Robotics Stack
-
-MuJoCo, MuJoCo Warp, mjlab, LeRobot, PyTorch, ONNX Runtime.
+* **Robotics:** Merged PRs in [mjlab](https://github.com/mujocolab/mjlab/pulls?q=is%3Apr+author%3Avssinghh+is%3Amerged) (RL rewards, commands, MuJoCo specs), [rosys](https://github.com/zauberzeug/rosys/pulls?q=is%3Apr+author%3Avssinghh+is%3Amerged) (camera calibration, GNSS, steering), and [linkforge](https://github.com/arounamounchili/linkforge/pulls?q=is%3Apr+author%3Avssinghh+is%3Amerged) (URDF mesh export).
+* **Other:** Built [leaktap](https://github.com/vssinghh/leaktap) for auditing coding agents and MCP servers, and contributed validation, redaction, and accessibility work to [gtfs-validator](https://github.com/MobilityData/gtfs-validator/pulls?q=is%3Apr+author%3Avssinghh+is%3Amerged), [phileas](https://github.com/philterd/phileas/pulls?q=is%3Apr+author%3Avssinghh+is%3Amerged), and [uswds](https://github.com/uswds/uswds/pulls?q=is%3Apr+author%3Avssinghh+is%3Amerged).
