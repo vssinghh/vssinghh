@@ -18,11 +18,11 @@ Software engineer building open source projects in robotics simulation, policy t
 
 ## Other Systems & Open Source Work
 
-* **[leaktap](https://github.com/vssinghh/leaktap):** Rust CLI, terminal dashboard, and local HTTP proxy wiretap that scans local configs, SQLite stores, and live API traffic from coding agents and MCP servers for leaked secrets.
-* **[MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator):** Built four Java spec validators for station pathways, stop proximity, child stop distances, and continuous transit trips ([`#2170`](https://github.com/MobilityData/gtfs-validator/pull/2170), [`#2173`](https://github.com/MobilityData/gtfs-validator/pull/2173), [`#2218`](https://github.com/MobilityData/gtfs-validator/pull/2218), [`#2244`](https://github.com/MobilityData/gtfs-validator/pull/2244)).
-* **[philterd/phileas](https://github.com/philterd/phileas):** Implemented HIPAA Safe Harbor zip code redaction and multi locale ISO 4217 currency detection filters in Java ([`#328`](https://github.com/philterd/phileas/pull/328), [`#487`](https://github.com/philterd/phileas/pull/487), [`#488`](https://github.com/philterd/phileas/pull/488)).
+* **[leaktap](https://github.com/vssinghh/leaktap):** CLI, terminal dashboard, and local HTTP proxy wiretap that scans local configs, SQLite stores, and live API traffic from coding agents and MCP servers for leaked secrets.
+* **[MobilityData/gtfs-validator](https://github.com/MobilityData/gtfs-validator):** Built four spec validators for station pathways, stop proximity, child stop distances, and continuous transit trips ([`#2170`](https://github.com/MobilityData/gtfs-validator/pull/2170), [`#2173`](https://github.com/MobilityData/gtfs-validator/pull/2173), [`#2218`](https://github.com/MobilityData/gtfs-validator/pull/2218), [`#2244`](https://github.com/MobilityData/gtfs-validator/pull/2244)).
+* **[philterd/phileas](https://github.com/philterd/phileas):** Implemented HIPAA Safe Harbor zip code redaction and multi locale ISO 4217 currency detection filters ([`#328`](https://github.com/philterd/phileas/pull/328), [`#487`](https://github.com/philterd/phileas/pull/487), [`#488`](https://github.com/philterd/phileas/pull/488)).
 * **[uswds/uswds](https://github.com/uswds/uswds):** Fixed a modal teardown bug in the U.S. Web Design System where pages stayed locked behind `aria-hidden` after the modal trigger left the DOM ([`#6786`](https://github.com/uswds/uswds/pull/6786)).
 
-## Stack
+## Robotics Stack
 
-Python, PyTorch, ONNX Runtime, MuJoCo, MuJoCo Warp, mjlab, LeRobot, Rust, Go, Java.
+MuJoCo, MuJoCo Warp, mjlab, LeRobot, PyTorch, ONNX Runtime.
