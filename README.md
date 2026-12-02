@@ -1,8 +1,8 @@
 Software engineer building open source projects in robotics simulation, policy training, and real robot deployment.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vssinghh/so101-mjlab/main/docs/so101_trained_lift_rollout.gif" width="48%" alt="SO-ARM101 lift policy in MuJoCo" />
-  <img src="https://raw.githubusercontent.com/vssinghh/so101-mjlab/main/docs/so101_real_lift_side.gif" width="48%" alt="SO-ARM101 50 Hz real hardware deployment" />
+  <img src="https://raw.githubusercontent.com/vssinghh/so101-mjlab/main/docs/so101_trained_lift_rollout.gif" width="42%" alt="SO-ARM101 lift policy in MuJoCo" />
+  <img src="https://raw.githubusercontent.com/vssinghh/so101-mjlab/main/docs/so101_real_lift_side.gif" width="56%" alt="SO-ARM101 50 Hz real hardware deployment" />
 </p>
 
 ## Robotics Projects
